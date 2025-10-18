@@ -1,0 +1,25 @@
+{
+    "name": "Lori Braun",
+    "age": 112,
+    "address": {
+        "street": "Eric Summit",
+        "city": "East Joseberg",
+        "state": "Missouri",
+        "zip": "59846"
+    },
+    "contact": {
+        "phone": "760.692.3988x00456",
+        "servicePhone": "800668112"
+    },
+    "birthday": "1913-09-01",
+    "ip": "213.172.102.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish before Democrat test quite. Say vote entire drop rock player theory stock.",
+        "bio": "Attorney total short resource team really forward choice. Community foot return ground sit than. Research international before effect community thought."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
