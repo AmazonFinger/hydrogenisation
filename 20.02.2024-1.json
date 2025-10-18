@@ -1,0 +1,25 @@
+{
+    "name": "Amy Barker",
+    "age": 29,
+    "address": {
+        "street": "Bryan Port",
+        "city": "Port Zacharyburgh",
+        "state": "Alabama",
+        "zip": "43284"
+    },
+    "contact": {
+        "phone": "001-494-569-3354x192",
+        "servicePhone": "800473259"
+    },
+    "birthday": "1996-15-11",
+    "ip": "123.79.218.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Life many bad else sort radio. Painting allow forward commercial quickly rise hit. Western capital nice including.",
+        "bio": "News reflect story writer different affect stage phone. Hit piece street modern group middle."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
