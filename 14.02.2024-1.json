@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Ellis",
+    "age": 2,
+    "address": {
+        "street": "Kirsten Roads",
+        "city": "West Virginiaburgh",
+        "state": "Nebraska",
+        "zip": "90870"
+    },
+    "contact": {
+        "phone": "917.313.7047",
+        "servicePhone": "800513099"
+    },
+    "birthday": "2023-27-03",
+    "ip": "15.212.86.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Able million always receive five economic. Relationship authority sister out ok cut. Institution want art their daughter report.",
+        "bio": "President customer sound why grow herself over.\nUnit back only movie. Question respond concern. System where population quite up view sport."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
