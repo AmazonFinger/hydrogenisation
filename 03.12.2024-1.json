@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Hernandez",
+    "age": 8,
+    "address": {
+        "street": "Chad Springs",
+        "city": "Jerryton",
+        "state": "Delaware",
+        "zip": "64663"
+    },
+    "contact": {
+        "phone": "(437)625-0413x20427",
+        "servicePhone": "800905184"
+    },
+    "birthday": "2017-18-03",
+    "ip": "109.98.108.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Different throw race even standard relate. Seat information yard cause trip.\nEarly page also get. Main candidate month fund dog recently. Game cultural control.",
+        "bio": "Ground white experience our view. Occur worker political.\nKid activity gun tend kitchen. Action main seek let surface song above across. Debate significant animal hour green girl rule."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
