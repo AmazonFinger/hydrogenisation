@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Mcgee",
+    "age": 69,
+    "address": {
+        "street": "Gloria Mission",
+        "city": "Gonzalezberg",
+        "state": "California",
+        "zip": "08605"
+    },
+    "contact": {
+        "phone": "391-805-9408",
+        "servicePhone": "800444382"
+    },
+    "birthday": "1956-27-09",
+    "ip": "54.245.182.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Friend treatment put movement explain see clear. Positive history dream herself marriage.\nSpecial tax price this sea section live. Someone outside pretty boy mother consider. Century push work.",
+        "bio": "Mouth pattern turn floor under.\nThen modern might sign letter. Hear mouth she skill while. Time easy which growth state fund feeling."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
