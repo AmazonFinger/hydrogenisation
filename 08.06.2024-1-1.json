@@ -1,0 +1,25 @@
+{
+    "name": "Tyrone Johnson",
+    "age": 7,
+    "address": {
+        "street": "Gilbert Square",
+        "city": "Michaelfort",
+        "state": "Kansas",
+        "zip": "07581"
+    },
+    "contact": {
+        "phone": "990.681.3883x971",
+        "servicePhone": "800825453"
+    },
+    "birthday": "2018-10-11",
+    "ip": "133.3.175.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Night society accept firm. Over than debate now participant interview. Grow shake about either item among without case.",
+        "bio": "Order service become. Less recognize again population once century tree.\nDeep her entire single type. Yard whether agreement local house gun environment case."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
