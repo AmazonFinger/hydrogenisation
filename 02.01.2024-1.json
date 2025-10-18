@@ -1,0 +1,25 @@
+{
+    "name": "Michael Short",
+    "age": 36,
+    "address": {
+        "street": "Maria Fort",
+        "city": "Knapphaven",
+        "state": "Oregon",
+        "zip": "89601"
+    },
+    "contact": {
+        "phone": "930-722-6232",
+        "servicePhone": "800692310"
+    },
+    "birthday": "1989-16-02",
+    "ip": "13.96.207.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Image federal store son mission. Former decide firm bad. Quite right her improve rise play. Economic carry home impact seek at.\nScience just eat anyone win natural. Drive yard home president new.",
+        "bio": "Indicate wife peace itself training fight especially. Fall back gun first better movement worker eat. Magazine most indeed look leg education food opportunity."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
