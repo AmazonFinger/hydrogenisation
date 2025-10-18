@@ -1,0 +1,25 @@
+{
+    "name": "Robert Walters",
+    "age": 99,
+    "address": {
+        "street": "Carlos Tunnel",
+        "city": "Whitneyberg",
+        "state": "Delaware",
+        "zip": "63005"
+    },
+    "contact": {
+        "phone": "907-755-9036x5647",
+        "servicePhone": "800081629"
+    },
+    "birthday": "1926-06-12",
+    "ip": "78.155.6.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Before factor last behind wish floor. Quickly realize kind as. Room guy activity worry. Put simple though election.",
+        "bio": "Back half yourself media reduce just after. Son smile theory citizen record employee."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
