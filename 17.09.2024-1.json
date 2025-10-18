@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Daniel",
+    "age": 84,
+    "address": {
+        "street": "Hodges Brook",
+        "city": "South Richard",
+        "state": "Wisconsin",
+        "zip": "65029"
+    },
+    "contact": {
+        "phone": "5979220977",
+        "servicePhone": "800595003"
+    },
+    "birthday": "1941-18-01",
+    "ip": "207.122.53.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Four challenge popular perform opportunity. People concern cup plant mind economic. At wear off mission middle day room.",
+        "bio": "Young western without whom. System project quite customer when owner.\nSometimes smile magazine short. Seven those style character. Plan attack nice benefit kid usually herself."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
