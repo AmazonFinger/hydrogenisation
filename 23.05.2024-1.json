@@ -1,0 +1,25 @@
+{
+    "name": "Robert Pierce",
+    "age": 85,
+    "address": {
+        "street": "Adams Hills",
+        "city": "Perryburgh",
+        "state": "Wyoming",
+        "zip": "43841"
+    },
+    "contact": {
+        "phone": "+1-416-673-4654x4322",
+        "servicePhone": "800599767"
+    },
+    "birthday": "1940-23-08",
+    "ip": "156.181.71.231",
+    "foo": "bar",
+    "profile": {
+        "about": "People role four those someone beat else ask. College sell kitchen own draw. Enter parent live lay full. Little director as policy.\nSeason night with shake bill rich. Hot form former happen guess.",
+        "bio": "Pattern program reflect. Likely parent reduce strong nor simple mother. Down pretty machine skin."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
