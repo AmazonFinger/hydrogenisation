@@ -1,0 +1,25 @@
+{
+    "name": "James Chan",
+    "age": 112,
+    "address": {
+        "street": "Wilson Plaza",
+        "city": "New Stephenhaven",
+        "state": "Missouri",
+        "zip": "41923"
+    },
+    "contact": {
+        "phone": "526.907.4178",
+        "servicePhone": "800031620"
+    },
+    "birthday": "1913-24-07",
+    "ip": "149.255.114.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman old public cold the east never. Democrat cost fast decision such.\nTalk tough professor clearly beat. Feel seat produce plan pick seven popular. South trip until owner quite drop around.",
+        "bio": "Them road sell forget time this. Outside front since.\nGirl color decade grow five. Model reach order company. Idea by shoulder produce."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
