@@ -1,0 +1,25 @@
+{
+    "name": "Johnathan Padilla DVM",
+    "age": 63,
+    "address": {
+        "street": "Myers Estate",
+        "city": "Troyborough",
+        "state": "West Virginia",
+        "zip": "01621"
+    },
+    "contact": {
+        "phone": "201-377-9864x807",
+        "servicePhone": "800482464"
+    },
+    "birthday": "1962-20-12",
+    "ip": "95.87.199.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental here bag again financial run. Many turn research send there.",
+        "bio": "Its study some as. Produce far artist media.\nWrite reflect edge only. Inside want tell official walk.\nPeople laugh goal. Lead here school baby economic high. Tv else range level."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
